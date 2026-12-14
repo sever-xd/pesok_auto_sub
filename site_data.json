@@ -1,11 +1,11 @@
 {
-  "last_update": "2026-12-13T20:32:51.589513+00:00",
+  "last_update": "2026-12-14T07:23:03.337139+00:00",
   "stats": {
     "total": 111,
-    "added_today": 101,
-    "removed_expired": 101,
-    "kept_from_previous": 10,
-    "date": "2026-12-13",
+    "added_today": 102,
+    "removed_expired": 102,
+    "kept_from_previous": 9,
+    "date": "2026-12-14",
     "countries": {
       "US": 3,
       "GB": 3,
@@ -59,9 +59,9 @@
     },
     "protocols": {
       "ss": 34,
-      "vmess": 37,
-      "vless": 15,
-      "trojan": 25
+      "vmess": 38,
+      "vless": 13,
+      "trojan": 26
     },
     "popular_countries": {
       "US": {
@@ -129,36 +129,36 @@
   "servers": [
     {
       "protocol": "ss",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%5Bpesok%5D%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2301",
-      "address": "185.230.230.18",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%5Bpesok%5D%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2301",
+      "address": "45.86.51.18",
       "port": 19999,
       "remark": "[pesok] 🇺🇸 США #01",
       "country": "US",
-      "fingerprint": "6acd2671e296ea2d6bc5f704587ad948",
-      "added_date": "2026-12-13",
-      "ping": 64
+      "fingerprint": "328c7697416d33bea305081848a6891d",
+      "added_date": "2026-12-14",
+      "ping": 76
     },
     {
       "protocol": "vmess",
-      "raw": "vmess://eyJ2IjogbnVsbCwgInBzIjogIltwZXNva10g8J+HuvCfh7gg0KHQqNCQICMwMiIsICJhZGQiOiAiMzguMTA3LjIyNi41IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogIiIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDk0M0ZBRSJ9",
-      "address": "38.107.226.5",
-      "port": 1270,
+      "raw": "vmess://eyJhZGQiOiAiNjcuMjIwLjk1LjMiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiNjcuMjIwLjk1LjMiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicGNzIjogIiIsICJwb3J0IjogMTgwMDAsICJwcyI6ICJbcGVzb2tdIPCfh7rwn4e4INCh0KjQkCAjMDIiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAibm9uZSIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIiLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBERTA4QTcifQ==",
+      "address": "67.220.95.3",
+      "port": 18000,
       "remark": "[pesok] 🇺🇸 США #02",
       "country": "US",
-      "fingerprint": "e134fc884f15552aea067d786af2335b",
-      "added_date": "2026-12-13",
-      "ping": 64
+      "fingerprint": "a4d4a86d019c6c96757b7f43c0748235",
+      "added_date": "2026-12-14",
+      "ping": 77
     },
     {
       "protocol": "vless",
-      "raw": "vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=tcp#%5Bpesok%5D%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2303",
-      "address": "47.253.226.114",
-      "port": 443,
+      "raw": "vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=aws.amazon.com&alpn=networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-&security=reality&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&sid=#%5Bpesok%5D%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2303",
+      "address": "159.89.87.21",
+      "port": 28190,
       "remark": "[pesok] 🇺🇸 США #03",
       "country": "US",
-      "fingerprint": "aeb3bcab738e62a7b1b31d83df4d36a6",
-      "added_date": "2026-12-13",
-      "ping": 63
+      "fingerprint": "78d859a358332eb4354d471fe5842459",
+      "added_date": "2026-12-14",
+      "ping": 77
     },
     {
       "protocol": "ss",
@@ -168,8 +168,8 @@
       "remark": "[pesok] 🇬🇧 Великобритания #01",
       "country": "GB",
       "fingerprint": "12651c846280f5dcec9ffa9fce1964a4",
-      "added_date": "2026-12-13",
-      "ping": 143
+      "added_date": "2026-12-14",
+      "ping": 137
     },
     {
       "protocol": "vmess",
@@ -179,8 +179,8 @@
       "remark": "[pesok] 🇬🇧 Великобритания #02",
       "country": "GB",
       "fingerprint": "87726b00b0543f2f7b5b714f6bee7ada",
-      "added_date": "2026-12-13",
-      "ping": -1
+      "added_date": "2026-12-14",
+      "ping": 149
     },
     {
       "protocol": "trojan",
@@ -190,7 +190,7 @@
       "remark": "[pesok] 🇬🇧 Великобритания #03",
       "country": "GB",
       "fingerprint": "8b05f4543e3e4357d7a607af3b7ca407",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -201,8 +201,8 @@
       "remark": "[pesok] 🇩🇪 Германия #01",
       "country": "DE",
       "fingerprint": "c91aac04fe3c3838a635baad6e9a338f",
-      "added_date": "2026-12-13",
-      "ping": 143
+      "added_date": "2026-12-14",
+      "ping": 149
     },
     {
       "protocol": "vmess",
@@ -212,8 +212,8 @@
       "remark": "[pesok] 🇩🇪 Германия #02",
       "country": "DE",
       "fingerprint": "081550f6910cb7587d02084d8efceb6a",
-      "added_date": "2026-12-13",
-      "ping": 152
+      "added_date": "2026-12-14",
+      "ping": 140
     },
     {
       "protocol": "trojan",
@@ -223,19 +223,19 @@
       "remark": "[pesok] 🇩🇪 Германия #03",
       "country": "DE",
       "fingerprint": "55119bb03d3fcb69d39ec661836a1cf8",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
       "protocol": "ss",
-      "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDSm1UQ0N4N0x0dWQ=@108.181.122.170:443#%5Bpesok%5D%20%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2301",
-      "address": "108.181.122.170",
+      "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#%5Bpesok%5D%20%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%2301",
+      "address": "108.181.124.226",
       "port": 443,
       "remark": "[pesok] 🇳🇱 Нидерланды #01",
       "country": "NL",
-      "fingerprint": "266ebcda12badc2d193a398e40430678",
-      "added_date": "2026-12-13",
-      "ping": 137
+      "fingerprint": "17739d67ac30e8d8349f2fdf43f8e915",
+      "added_date": "2026-12-14",
+      "ping": 141
     },
     {
       "protocol": "vmess",
@@ -245,7 +245,7 @@
       "remark": "[pesok] 🇳🇱 Нидерланды #02",
       "country": "NL",
       "fingerprint": "316d040b322bfa9893ab6798941aee9f",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -256,7 +256,7 @@
       "remark": "[pesok] 🇳🇱 Нидерланды #03",
       "country": "NL",
       "fingerprint": "c0c994569d1c696ac87a927aace3b9a3",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -267,7 +267,7 @@
       "remark": "[pesok] 🇫🇷 Франция #01",
       "country": "FR",
       "fingerprint": "116b6eac417c445b73f09ba7dd21780f",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": 152
     },
     {
@@ -278,8 +278,8 @@
       "remark": "[pesok] 🇫🇷 Франция #02",
       "country": "FR",
       "fingerprint": "cb89ff6e059e634f75877069783b8eaf",
-      "added_date": "2026-12-13",
-      "ping": 157
+      "added_date": "2026-12-14",
+      "ping": 170
     },
     {
       "protocol": "trojan",
@@ -289,7 +289,7 @@
       "remark": "[pesok] 🇫🇷 Франция #03",
       "country": "FR",
       "fingerprint": "5db9e88bcad8c558826f906fd4df1e68",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -300,19 +300,19 @@
       "remark": "[pesok] 🇯🇵 Япония #01",
       "country": "JP",
       "fingerprint": "1ff68d65f6e13985cd740522a1a5c18e",
-      "added_date": "2026-12-13",
-      "ping": 151
+      "added_date": "2026-12-14",
+      "ping": -1
     },
     {
       "protocol": "ss",
-      "raw": "ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:443#%5Bpesok%5D%20%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%2302",
+      "raw": "ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#%5Bpesok%5D%20%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%2302",
       "address": "84.247.155.196",
-      "port": 443,
+      "port": 80,
       "remark": "[pesok] 🇯🇵 Япония #02",
       "country": "JP",
-      "fingerprint": "9545a35ce49711e52b9c8ddcfca08051",
-      "added_date": "2026-12-13",
-      "ping": 117
+      "fingerprint": "8b338f8579533cee703f258374aea7dc",
+      "added_date": "2026-12-14",
+      "ping": 152
     },
     {
       "protocol": "vmess",
@@ -322,8 +322,8 @@
       "remark": "[pesok] 🇯🇵 Япония #03",
       "country": "JP",
       "fingerprint": "a5c538873163bacd25bd3098b5278523",
-      "added_date": "2026-12-13",
-      "ping": 112
+      "added_date": "2026-12-14",
+      "ping": 173
     },
     {
       "protocol": "ss",
@@ -333,8 +333,8 @@
       "remark": "[pesok] 🇸🇬 Сингапур #01",
       "country": "SG",
       "fingerprint": "99e3149743ec03a244a0defd4471046e",
-      "added_date": "2026-12-13",
-      "ping": 161
+      "added_date": "2026-12-14",
+      "ping": 192
     },
     {
       "protocol": "vmess",
@@ -344,8 +344,8 @@
       "remark": "[pesok] 🇸🇬 Сингапур #02",
       "country": "SG",
       "fingerprint": "d5789fd8f72fb14b206d70e519b5fc29",
-      "added_date": "2026-12-13",
-      "ping": 1221
+      "added_date": "2026-12-14",
+      "ping": 198
     },
     {
       "protocol": "trojan",
@@ -355,8 +355,8 @@
       "remark": "[pesok] 🇸🇬 Сингапур #03",
       "country": "SG",
       "fingerprint": "fe83ae03be01f713af026026df90fc04",
-      "added_date": "2026-12-13",
-      "ping": 162
+      "added_date": "2026-12-14",
+      "ping": 197
     },
     {
       "protocol": "vmess",
@@ -366,7 +366,7 @@
       "remark": "[pesok] 🇰🇷 Южная Корея #01",
       "country": "KR",
       "fingerprint": "ac00ccf9c0d77137f5419976bbdcd4c7",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -377,7 +377,7 @@
       "remark": "[pesok] 🇰🇷 Южная Корея #02",
       "country": "KR",
       "fingerprint": "d880789e1c977f96a951ccf2007c2b25",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -388,7 +388,7 @@
       "remark": "[pesok] 🇰🇷 Южная Корея #03",
       "country": "KR",
       "fingerprint": "1c2772bc4c4628c0317cdc6a5fb7c728",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -399,8 +399,8 @@
       "remark": "[pesok] 🇭🇰 Гонконг #01",
       "country": "HK",
       "fingerprint": "18f492b0e7546a07c522fede12aeb234",
-      "added_date": "2026-12-13",
-      "ping": 1621
+      "added_date": "2026-12-14",
+      "ping": 237
     },
     {
       "protocol": "ss",
@@ -410,8 +410,8 @@
       "remark": "[pesok] 🇭🇰 Гонконг #02",
       "country": "HK",
       "fingerprint": "249805eda2d17133ca3c8b2c6122a689",
-      "added_date": "2026-12-13",
-      "ping": 141
+      "added_date": "2026-12-14",
+      "ping": 158
     },
     {
       "protocol": "trojan",
@@ -421,7 +421,7 @@
       "remark": "[pesok] 🇭🇰 Гонконг #03",
       "country": "HK",
       "fingerprint": "03df2d7afd2f5b05cd2040da0724673f",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -432,30 +432,30 @@
       "remark": "[pesok] 🇨🇦 Канада #01",
       "country": "CA",
       "fingerprint": "e19076b99d28b3fe4812a83635bc8497",
-      "added_date": "2026-12-13",
-      "ping": 63
+      "added_date": "2026-12-14",
+      "ping": 1077
     },
     {
       "protocol": "vmess",
-      "raw": "vmess://eyJhZGQiOiAiMTM0LjE5NS4xOTYuMjExIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJbcGVzb2tdIPCfh6jwn4emINCa0LDQvdCw0LTQsCAjMDIiLCAic2N5IjogImF1dG8iLCAic25pIjogImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=",
-      "address": "134.195.196.211",
+      "raw": "vmess://eyJhZGQiOiAiMjMuMTYyLjIwMC4xOTgiLCAiYWlkIjogMCwgImhvc3QiOiAibGVhcm4uaGVhbHRoY2FyZWpvYnNodWJlbmhhbmNlbWVkaWNhbHByb2Zlc3Npb25hbHNraWxsc3RvZGF5LmNvbSIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJbcGVzb2tdIPCfh6jwn4emINCa0LDQvdCw0LTQsCAjMDIiLCAic25pIjogImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=",
+      "address": "23.162.200.198",
       "port": 18000,
       "remark": "[pesok] 🇨🇦 Канада #02",
       "country": "CA",
-      "fingerprint": "d03318c1c307e628b5887e6ee4246300",
-      "added_date": "2026-12-13",
-      "ping": 57
+      "fingerprint": "e909a6382c2fbbb548a74787c3698932",
+      "added_date": "2026-12-14",
+      "ping": 56
     },
     {
-      "protocol": "vless",
-      "raw": "vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?fp=random&host=www.google.com&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#%5Bpesok%5D%20%F0%9F%87%A8%F0%9F%87%A6%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%2303",
-      "address": "66.70.179.198",
-      "port": 2053,
+      "protocol": "trojan",
+      "raw": "trojan://telegram-id-directvpn@52.60.59.39:22222?security=tls&sni=trojan.burgerip.co.uk#%5Bpesok%5D%20%F0%9F%87%A8%F0%9F%87%A6%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%2303",
+      "address": "52.60.59.39",
+      "port": 22222,
       "remark": "[pesok] 🇨🇦 Канада #03",
       "country": "CA",
-      "fingerprint": "c2db58a9dcac43485cfce403091cf5fc",
-      "added_date": "2026-12-13",
-      "ping": 66
+      "fingerprint": "526e20fb2496076c6ff5edeefc83adac",
+      "added_date": "2026-12-14",
+      "ping": -1
     },
     {
       "protocol": "vmess",
@@ -465,8 +465,8 @@
       "remark": "[pesok] 🇦🇺 Австралия #01",
       "country": "AU",
       "fingerprint": "898b54e5ae85ed62ee8255f6391cb86a",
-      "added_date": "2026-12-13",
-      "ping": 161
+      "added_date": "2026-12-14",
+      "ping": 90
     },
     {
       "protocol": "ss",
@@ -476,7 +476,7 @@
       "remark": "[pesok] 🇦🇺 Австралия #02",
       "country": "AU",
       "fingerprint": "9fd8d400c0754a65b16acf333f395f0f",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -487,8 +487,8 @@
       "remark": "[pesok] 🇦🇺 Австралия #03",
       "country": "AU",
       "fingerprint": "f2e6e4320af052602b89fba5959fd3f4",
-      "added_date": "2026-12-13",
-      "ping": 102
+      "added_date": "2026-12-14",
+      "ping": 132
     },
     {
       "protocol": "ss",
@@ -498,8 +498,8 @@
       "remark": "[pesok] 🇫🇮 Финляндия #01",
       "country": "FI",
       "fingerprint": "068761eb3ad8ba2ff4f4b125c5b6ead7",
-      "added_date": "2026-12-13",
-      "ping": 155
+      "added_date": "2026-12-14",
+      "ping": 196
     },
     {
       "protocol": "trojan",
@@ -509,8 +509,8 @@
       "remark": "[pesok] 🇫🇮 Финляндия #02",
       "country": "FI",
       "fingerprint": "f96ad5d7ada191d3e93c4d1c17250cfe",
-      "added_date": "2026-12-13",
-      "ping": 161
+      "added_date": "2026-12-14",
+      "ping": 163
     },
     {
       "protocol": "vmess",
@@ -520,8 +520,8 @@
       "remark": "[pesok] 🇫🇮 Финляндия #03",
       "country": "FI",
       "fingerprint": "67acec2c265a280569b9c262f142dbd6",
-      "added_date": "2026-12-13",
-      "ping": 171
+      "added_date": "2026-12-14",
+      "ping": 169
     },
     {
       "protocol": "ss",
@@ -531,8 +531,8 @@
       "remark": "[pesok] 🇸🇪 Швеция #01",
       "country": "SE",
       "fingerprint": "6ce11cc7475f78c7dcfa482f571f6b2e",
-      "added_date": "2026-12-13",
-      "ping": 168
+      "added_date": "2026-12-14",
+      "ping": 171
     },
     {
       "protocol": "vmess",
@@ -542,7 +542,7 @@
       "remark": "[pesok] 🇸🇪 Швеция #02",
       "country": "SE",
       "fingerprint": "de56c0adf9ba87cce343b773d632f59d",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -553,7 +553,7 @@
       "remark": "[pesok] 🇸🇪 Швеция #03",
       "country": "SE",
       "fingerprint": "b7e21d721419e3a91ef1c44dfc836109",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -564,30 +564,30 @@
       "remark": "[pesok] 🇹🇷 Турция #01",
       "country": "TR",
       "fingerprint": "148f47a862b3d15282b9f8c7d9cd56fc",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
-    },
-    {
-      "protocol": "vless",
-      "raw": "vless://649dfdd5-ce87-464f-b8e0-ee07d6ba675d@homestead-walloping.sports-streams.org:443?&security=reality&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&fp=chrome&packet-encoding=xudp&sni=repost.uz&type=xhttp#%5Bpesok%5D%20%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%2302",
-      "address": "homestead-walloping.sports-streams.org",
-      "port": 443,
-      "remark": "[pesok] 🇹🇷 Турция #02",
-      "country": "TR",
-      "fingerprint": "a2ed6b307ccb97bb67477afd0e08905a",
-      "added_date": "2026-12-13",
-      "ping": 351
     },
     {
       "protocol": "vmess",
-      "raw": "vmess://eyJhZGQiOiAiMjEyLjY0LjE5My44MyIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiN2NmNWFmMjktN2JjMy00NGI2LTkyNjktZGQ2N2YyOTVkZWYzIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAicG9ydCI6IDM0MTYyLCAicHMiOiAiW3Blc29rXSDwn4e58J+HtyDQotGD0YDRhtC40Y8gIzAzIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=",
+      "raw": "vmess://eyJhZGQiOiAiMjEyLjY0LjE5My44MyIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiN2NmNWFmMjktN2JjMy00NGI2LTkyNjktZGQ2N2YyOTVkZWYzIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAicG9ydCI6IDM0MTYyLCAicHMiOiAiW3Blc29rXSDwn4e58J+HtyDQotGD0YDRhtC40Y8gIzAyIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=",
       "address": "212.64.193.83",
       "port": 34162,
-      "remark": "[pesok] 🇹🇷 Турция #03",
+      "remark": "[pesok] 🇹🇷 Турция #02",
       "country": "TR",
       "fingerprint": "1e862a895c284721f68066719b213b71",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
+    },
+    {
+      "protocol": "vmess",
+      "raw": "vmess://eyJhZGQiOiAiNDUuOTQuMTY5LjE0MiIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiODI0YzU4YjEtNjViYS00NjgwLWE2MDktNjYzYTAwMGRiYjkyIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi93c3MxMzg4OSIsICJwb3J0IjogNDQzLCAicHMiOiAiW3Blc29rXSDwn4e58J+HtyDQotGD0YDRhtC40Y8gIzAzIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=",
+      "address": "45.94.169.142",
+      "port": 443,
+      "remark": "[pesok] 🇹🇷 Турция #03",
+      "country": "TR",
+      "fingerprint": "690ecdbeef36f08f8177642a0df1c70c",
+      "added_date": "2026-12-14",
+      "ping": 199
     },
     {
       "protocol": "vmess",
@@ -597,7 +597,7 @@
       "remark": "[pesok] 🇮🇳 Индия #01",
       "country": "IN",
       "fingerprint": "ef550a3a5158760b91bd6a5f5e590f17",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -608,8 +608,8 @@
       "remark": "[pesok] 🇮🇳 Индия #02",
       "country": "IN",
       "fingerprint": "fad9720e616cc324b0b4fe2fdf77ac68",
-      "added_date": "2026-12-13",
-      "ping": 206
+      "added_date": "2026-12-14",
+      "ping": 231
     },
     {
       "protocol": "ss",
@@ -619,7 +619,7 @@
       "remark": "[pesok] 🇮🇳 Индия #03",
       "country": "IN",
       "fingerprint": "6dab63214591ef0e6a8cbb3753805b91",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -630,8 +630,8 @@
       "remark": "[pesok] 🇦🇪 ОАЭ #01",
       "country": "AE",
       "fingerprint": "245e66a5332a77290e5bc3fde1edd079",
-      "added_date": "2026-12-13",
-      "ping": 138
+      "added_date": "2026-12-14",
+      "ping": 166
     },
     {
       "protocol": "vmess",
@@ -641,8 +641,8 @@
       "remark": "[pesok] 🇦🇪 ОАЭ #02",
       "country": "AE",
       "fingerprint": "3ee564d6bd94a8e11fa36497a4409fb7",
-      "added_date": "2026-12-13",
-      "ping": 166
+      "added_date": "2026-12-14",
+      "ping": 29
     },
     {
       "protocol": "vless",
@@ -653,7 +653,7 @@
       "country": "AR",
       "fingerprint": "d6ad2f7b1efccd20238835f06b9416de",
       "added_date": "2026-11-20",
-      "ping": 185
+      "ping": 204
     },
     {
       "protocol": "vless",
@@ -674,8 +674,8 @@
       "remark": "[pesok] 🇦🇹 Австрия #01",
       "country": "AT",
       "fingerprint": "3fa95de74ddce2057eac9be8fc452ec4",
-      "added_date": "2026-12-13",
-      "ping": 159
+      "added_date": "2026-12-14",
+      "ping": 153
     },
     {
       "protocol": "trojan",
@@ -685,7 +685,7 @@
       "remark": "[pesok] 🇦🇹 Австрия #02",
       "country": "AT",
       "fingerprint": "1c98282bf3de89f7b932e0c84f72fb0e",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -696,8 +696,8 @@
       "remark": "[pesok] 🇧🇪 Бельгия #01",
       "country": "BE",
       "fingerprint": "34fd71e196b4d7b4de0d91f14fe524e2",
-      "added_date": "2026-12-13",
-      "ping": 146
+      "added_date": "2026-12-14",
+      "ping": 152
     },
     {
       "protocol": "ss",
@@ -707,7 +707,7 @@
       "remark": "[pesok] 🇧🇪 Бельгия #02",
       "country": "BE",
       "fingerprint": "b2892be59a5127d0111b3e4c515610b5",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -718,7 +718,7 @@
       "remark": "[pesok] 🇧🇬 Болгария #01",
       "country": "BG",
       "fingerprint": "d5bf5952c47a849b418d5eb57014714b",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -729,7 +729,7 @@
       "remark": "[pesok] 🇧🇬 Болгария #02",
       "country": "BG",
       "fingerprint": "67a35df589ed66402d01b42dffb2a5e5",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -740,7 +740,7 @@
       "remark": "[pesok] 🇧🇷 Бразилия #01",
       "country": "BR",
       "fingerprint": "7a2eca8ad923b7c056c23ebec78f5d14",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -752,7 +752,7 @@
       "country": "BR",
       "fingerprint": "b971f5efad09e7fbc3338e936290a134",
       "added_date": "2026-12-01",
-      "ping": 262
+      "ping": 309
     },
     {
       "protocol": "ss",
@@ -762,8 +762,8 @@
       "remark": "[pesok] 🇨🇭 Швейцария #01",
       "country": "CH",
       "fingerprint": "bbd9f3ec85a5f32096106c1b3b7c20e1",
-      "added_date": "2026-12-13",
-      "ping": 158
+      "added_date": "2026-12-14",
+      "ping": 166
     },
     {
       "protocol": "trojan",
@@ -773,7 +773,7 @@
       "remark": "[pesok] 🇨🇭 Швейцария #02",
       "country": "CH",
       "fingerprint": "9f4f0cff86d7a828b4941a7bb2e0704f",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -784,8 +784,8 @@
       "remark": "[pesok] 🇨🇿 Чехия #01",
       "country": "CZ",
       "fingerprint": "7c7640adbc9fa93ccb773c2efff538a7",
-      "added_date": "2026-12-13",
-      "ping": 504
+      "added_date": "2026-12-14",
+      "ping": 312
     },
     {
       "protocol": "trojan",
@@ -795,7 +795,7 @@
       "remark": "[pesok] 🇨🇿 Чехия #02",
       "country": "CZ",
       "fingerprint": "4681dc81563685847934aaf348aa911d",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -806,8 +806,8 @@
       "remark": "[pesok] 🇩🇰 Дания #01",
       "country": "DK",
       "fingerprint": "edea91fd8fed28a8bea18573b91a10b2",
-      "added_date": "2026-12-13",
-      "ping": 141
+      "added_date": "2026-12-14",
+      "ping": 164
     },
     {
       "protocol": "ss",
@@ -817,7 +817,7 @@
       "remark": "[pesok] 🇩🇰 Дания #02",
       "country": "DK",
       "fingerprint": "8c74c423dce135172ecdb753ed7c1ee0",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -828,7 +828,7 @@
       "remark": "[pesok] 🇪🇪 Эстония #01",
       "country": "EE",
       "fingerprint": "3d12a4d97a6b03cfa7ecebaf9b1c7230",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -839,7 +839,7 @@
       "remark": "[pesok] 🇪🇪 Эстония #02",
       "country": "EE",
       "fingerprint": "0b79b5b3d1a018b0f54a2dfd36c1ffd2",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -850,8 +850,8 @@
       "remark": "[pesok] 🇪🇸 Испания #01",
       "country": "ES",
       "fingerprint": "3df2ca0cee7beaf49b30591879737431",
-      "added_date": "2026-12-13",
-      "ping": 172
+      "added_date": "2026-12-14",
+      "ping": 155
     },
     {
       "protocol": "vmess",
@@ -861,8 +861,8 @@
       "remark": "[pesok] 🇪🇸 Испания #02",
       "country": "ES",
       "fingerprint": "65c38a9e779aed42320c99d4acdf361b",
-      "added_date": "2026-12-13",
-      "ping": 165
+      "added_date": "2026-12-14",
+      "ping": 166
     },
     {
       "protocol": "trojan",
@@ -872,7 +872,7 @@
       "remark": "[pesok] 🇬🇷 Греция #01",
       "country": "GR",
       "fingerprint": "ab00eb6f4ffe82d9ad741d057fa3ca1b",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -883,7 +883,7 @@
       "remark": "[pesok] 🇬🇷 Греция #02",
       "country": "GR",
       "fingerprint": "292d07756770700cccf69067307690bb",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -894,8 +894,8 @@
       "remark": "[pesok] 🇭🇺 Венгрия #01",
       "country": "HU",
       "fingerprint": "6c107c56f0da239056b7458d80098a4d",
-      "added_date": "2026-12-13",
-      "ping": 165
+      "added_date": "2026-12-14",
+      "ping": 166
     },
     {
       "protocol": "vless",
@@ -916,7 +916,7 @@
       "remark": "[pesok] 🇮🇩 Индонезия #01",
       "country": "ID",
       "fingerprint": "680e9a76adbcc26a8cffb820b0931de6",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -927,7 +927,7 @@
       "remark": "[pesok] 🇮🇩 Индонезия #02",
       "country": "ID",
       "fingerprint": "2ad25f889e19e12f4c4bc2d241fd5096",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -938,7 +938,7 @@
       "remark": "[pesok] 🌐 IE #01",
       "country": "IE",
       "fingerprint": "48fd7a3253800022a4a1c30c4b3b054c",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -949,30 +949,30 @@
       "remark": "[pesok] 🌐 IE #02",
       "country": "IE",
       "fingerprint": "2ae66e8fe2fe59c0918cba40ae771c55",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
       "protocol": "vless",
-      "raw": "vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?type=tcp&security=reality&sni=805c0et.il1.safetunn.shop&flow=xtls-rprx-vision&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&sid=f29a40c384d08fe7&fp=firefox#%5Bpesok%5D%20%F0%9F%87%AE%F0%9F%87%B1%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C%20%2301",
-      "address": "196.242.10.64",
+      "raw": "vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.63:443?&security=reality&flow=xtls-rprx-vision&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&fp=firefox&packet-encoding=xudp&sni=33999at.de22.hopnode.icu&type=tcp&headerType=none&host=33999at.de22.hopnode.icu&path=%2F#%5Bpesok%5D%20%F0%9F%87%AE%F0%9F%87%B1%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8C%20%2301",
+      "address": "109.66.98.63",
       "port": 443,
       "remark": "[pesok] 🇮🇱 Израиль #01",
       "country": "IL",
-      "fingerprint": "6e30c8426ba55aca3f06067d425d6183",
-      "added_date": "2026-12-08",
-      "ping": 220
+      "fingerprint": "14c45f226a6e87d31142cad24f9b9700",
+      "added_date": "2026-12-14",
+      "ping": 188
     },
     {
       "protocol": "ss",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%5Bpesok%5D%20%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%2301",
-      "address": "202.50.253.81",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%5Bpesok%5D%20%F0%9F%87%AE%F0%9F%87%B9%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%2301",
+      "address": "202.50.253.54",
       "port": 19999,
       "remark": "[pesok] 🇮🇹 Италия #01",
       "country": "IT",
-      "fingerprint": "b2a5fbff45d16e4ba17ea353e673d870",
-      "added_date": "2026-12-13",
-      "ping": 161
+      "fingerprint": "00b05104e35f645b616a64b15c32f61e",
+      "added_date": "2026-12-14",
+      "ping": 171
     },
     {
       "protocol": "vmess",
@@ -982,30 +982,30 @@
       "remark": "[pesok] 🇮🇹 Италия #02",
       "country": "IT",
       "fingerprint": "31a3c770b64c8be67ebe9ec87d658fe5",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
       "protocol": "vmess",
-      "raw": "vmess://eyJhZGQiOiAiNDUuODIuMzEuMTY0IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICI5YzA1MGE4Ni1kNjEyLTQ4ZjEtZWMzMi1lNTczZGYwOGExYjciLCAibmV0IjogImh0dHAiLCAicGF0aCI6ICIiLCAicG9ydCI6IDMzODksICJwcyI6ICJbcGVzb2tdIPCfh7Dwn4e/INCa0LDQt9Cw0YXRgdGC0LDQvSAjMDEiLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==",
-      "address": "45.82.31.164",
-      "port": 3389,
+      "raw": "vmess://eyJhZGQiOiAiM2gta2F6YWtoc3RhbjEuMDl2cG4uY29tIiwgImFpZCI6IDAsICJob3N0IjogIjNoLWthemFraHN0YW4xLjA5dnBuLmNvbSIsICJpZCI6ICI1NjdmNGJlNS0xMmFiLTQyZTEtYjhkOS1kYjZmZDFmZGQzMWMiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3ZtZXNzLyIsICJwb3J0IjogODAsICJwcyI6ICJbcGVzb2tdIPCfh7Dwn4e/INCa0LDQt9Cw0YXRgdGC0LDQvSAjMDEiLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==",
+      "address": "3h-kazakhstan1.09vpn.com",
+      "port": 80,
       "remark": "[pesok] 🇰🇿 Казахстан #01",
       "country": "KZ",
-      "fingerprint": "e272f94c91c7ccbb3e4c7de6f2fb1a0c",
-      "added_date": "2026-12-13",
-      "ping": -1
+      "fingerprint": "2c1b90cab116b49de7544e5922afb46a",
+      "added_date": "2026-12-14",
+      "ping": 283
     },
     {
       "protocol": "vmess",
-      "raw": "vmess://eyJhZGQiOiAiMjE3Ljc2LjY0LjE5NSIsICJhaWQiOiAwLCAiaG9zdCI6ICJza3VvbmUuc2VydmVtaW5lY3JhZnQubmV0IiwgImlkIjogIjRhYmRmNThlLTA1MTYtNDY4ZC05NTcxLWZlMjVjYjQ4OTdlZiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvIiwgInBvcnQiOiA0NDMsICJwcyI6ICJbcGVzb2tdIPCfh7Dwn4e/INCa0LDQt9Cw0YXRgdGC0LDQvSAjMDIiLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==",
-      "address": "217.76.64.195",
-      "port": 443,
+      "raw": "vmess://eyJhZGQiOiAiNDUuODIuMzEuMTY0IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICI5YzA1MGE4Ni1kNjEyLTQ4ZjEtZWMzMi1lNTczZGYwOGExYjciLCAibmV0IjogImh0dHAiLCAicGF0aCI6ICIiLCAicG9ydCI6IDMzODksICJwcyI6ICJbcGVzb2tdIPCfh7Dwn4e/INCa0LDQt9Cw0YXRgdGC0LDQvSAjMDIiLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==",
+      "address": "45.82.31.164",
+      "port": 3389,
       "remark": "[pesok] 🇰🇿 Казахстан #02",
       "country": "KZ",
-      "fingerprint": "4f730ecc1e35d4f3760798c76ce84442",
-      "added_date": "2026-12-13",
-      "ping": 224
+      "fingerprint": "e272f94c91c7ccbb3e4c7de6f2fb1a0c",
+      "added_date": "2026-12-14",
+      "ping": -1
     },
     {
       "protocol": "vless",
@@ -1015,8 +1015,8 @@
       "remark": "[pesok] 🇱🇹 Литва #01",
       "country": "LT",
       "fingerprint": "e8ab590a3f627dbf9bc147c2acf02536",
-      "added_date": "2026-12-13",
-      "ping": 252
+      "added_date": "2026-12-14",
+      "ping": 234
     },
     {
       "protocol": "ss",
@@ -1026,7 +1026,7 @@
       "remark": "[pesok] 🇱🇹 Литва #02",
       "country": "LT",
       "fingerprint": "de61f94026a3627ad401a78b60c851c8",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1037,7 +1037,7 @@
       "remark": "[pesok] 🇱🇻 Латвия #01",
       "country": "LV",
       "fingerprint": "393ab927cfa1cc9b43c819d929a0e563",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1048,8 +1048,8 @@
       "remark": "[pesok] 🇱🇻 Латвия #02",
       "country": "LV",
       "fingerprint": "bee041b5c8a64fe23981474fd2b88557",
-      "added_date": "2026-12-13",
-      "ping": 156
+      "added_date": "2026-12-14",
+      "ping": 143
     },
     {
       "protocol": "ss",
@@ -1059,7 +1059,7 @@
       "remark": "[pesok] 🇲🇽 Мексика #01",
       "country": "MX",
       "fingerprint": "3be79e7e6f2c0d210106d37d6ee2d708",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1071,7 +1071,7 @@
       "country": "MX",
       "fingerprint": "12eeb7f9af92543d1fdb431a959788a4",
       "added_date": "2026-12-06",
-      "ping": 141
+      "ping": 104
     },
     {
       "protocol": "trojan",
@@ -1081,8 +1081,8 @@
       "remark": "[pesok] 🇲🇾 Малайзия #01",
       "country": "MY",
       "fingerprint": "1bd404891ee8217c023a5e960b29ec99",
-      "added_date": "2026-12-13",
-      "ping": 168
+      "added_date": "2026-12-14",
+      "ping": 198
     },
     {
       "protocol": "vmess",
@@ -1092,8 +1092,8 @@
       "remark": "[pesok] 🇲🇾 Малайзия #02",
       "country": "MY",
       "fingerprint": "982715b907afec4e2bba7f123ed9621c",
-      "added_date": "2026-12-13",
-      "ping": 78
+      "added_date": "2026-12-14",
+      "ping": 42
     },
     {
       "protocol": "vmess",
@@ -1103,7 +1103,7 @@
       "remark": "[pesok] 🇳🇴 Норвегия #01",
       "country": "NO",
       "fingerprint": "235f2700a22df749a93a039a6a4ddaa8",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1114,7 +1114,7 @@
       "remark": "[pesok] 🇳🇴 Норвегия #02",
       "country": "NO",
       "fingerprint": "ea10925615bb00884e003ed40a345988",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1125,8 +1125,8 @@
       "remark": "[pesok] 🇵🇭 Филиппины #01",
       "country": "PH",
       "fingerprint": "415e67193199b79c05f58c389c0955d2",
-      "added_date": "2026-12-13",
-      "ping": 154
+      "added_date": "2026-12-14",
+      "ping": 179
     },
     {
       "protocol": "trojan",
@@ -1136,8 +1136,8 @@
       "remark": "[pesok] 🇵🇭 Филиппины #02",
       "country": "PH",
       "fingerprint": "9959512964159ee5195223c220d0bd21",
-      "added_date": "2026-12-13",
-      "ping": 476
+      "added_date": "2026-12-14",
+      "ping": 590
     },
     {
       "protocol": "trojan",
@@ -1147,8 +1147,8 @@
       "remark": "[pesok] 🇵🇱 Польша #01",
       "country": "PL",
       "fingerprint": "e6f8b1020ed725861bc6204cce05eae9",
-      "added_date": "2026-12-13",
-      "ping": 165
+      "added_date": "2026-12-14",
+      "ping": 191
     },
     {
       "protocol": "ss",
@@ -1158,7 +1158,7 @@
       "remark": "[pesok] 🇵🇱 Польша #02",
       "country": "PL",
       "fingerprint": "1e5414de845751d9524b5fd1f1f1d567",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1180,7 +1180,7 @@
       "remark": "[pesok] 🇷🇴 Румыния #01",
       "country": "RO",
       "fingerprint": "742f6775a042afb68ca7e2d06b5e1f28",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1192,7 +1192,7 @@
       "country": "RO",
       "fingerprint": "c4ef7dc52cac128cb42936f24e128fa1",
       "added_date": "2026-12-08",
-      "ping": 182
+      "ping": 192
     },
     {
       "protocol": "ss",
@@ -1202,8 +1202,8 @@
       "remark": "[pesok] 🇷🇺 Россия #01",
       "country": "RU",
       "fingerprint": "3898dddb5a72c797b81d8c5f28e73830",
-      "added_date": "2026-12-13",
-      "ping": 182
+      "added_date": "2026-12-14",
+      "ping": 192
     },
     {
       "protocol": "vmess",
@@ -1213,7 +1213,7 @@
       "remark": "[pesok] 🇷🇺 Россия #02",
       "country": "RU",
       "fingerprint": "4018b43b30308132afde11da5d1150df",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1224,8 +1224,8 @@
       "remark": "[pesok] 🇹🇭 Таиланд #01",
       "country": "TH",
       "fingerprint": "3c4d019e6ca4155f106f56adc9bd53d7",
-      "added_date": "2026-12-13",
-      "ping": 198
+      "added_date": "2026-12-14",
+      "ping": 242
     },
     {
       "protocol": "vless",
@@ -1236,7 +1236,7 @@
       "country": "TH",
       "fingerprint": "dccca65c35957cfb84b60df431668a6c",
       "added_date": "2026-12-12",
-      "ping": 472
+      "ping": 467
     },
     {
       "protocol": "trojan",
@@ -1246,8 +1246,8 @@
       "remark": "[pesok] 🇹🇼 Тайвань #01",
       "country": "TW",
       "fingerprint": "ad1538335df2f37974793ecc2e82aabb",
-      "added_date": "2026-12-13",
-      "ping": 190
+      "added_date": "2026-12-14",
+      "ping": 207
     },
     {
       "protocol": "vmess",
@@ -1257,7 +1257,7 @@
       "remark": "[pesok] 🇹🇼 Тайвань #02",
       "country": "TW",
       "fingerprint": "479ea3810f3ee832225793505f734235",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1268,8 +1268,8 @@
       "remark": "[pesok] 🇺🇦 Украина #01",
       "country": "UA",
       "fingerprint": "e042d26a550e7b1300592e451b3a46dc",
-      "added_date": "2026-12-13",
-      "ping": 164
+      "added_date": "2026-12-14",
+      "ping": 176
     },
     {
       "protocol": "ss",
@@ -1279,7 +1279,7 @@
       "remark": "[pesok] 🇺🇦 Украина #02",
       "country": "UA",
       "fingerprint": "392c3abd31e560df4ad502b78cb22084",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1290,7 +1290,7 @@
       "remark": "[pesok] 🇺🇿 Узбекистан #01",
       "country": "UZ",
       "fingerprint": "747f9593bfa9f0b6a8bcd9deef482d74",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": 214
     },
     {
@@ -1312,7 +1312,7 @@
       "remark": "[pesok] 🇻🇳 Вьетнам #01",
       "country": "VN",
       "fingerprint": "dea694c1d4c3921f075fbe64909d22a8",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
@@ -1323,19 +1323,19 @@
       "remark": "[pesok] 🇻🇳 Вьетнам #02",
       "country": "VN",
       "fingerprint": "8bcfddad56020eb770b6ce9013f651bd",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     },
     {
       "protocol": "ss",
-      "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#%5Bpesok%5D%20%F0%9F%87%BF%F0%9F%87%A6%20%D0%AE%D0%90%D0%A0%20%2301",
-      "address": "102.133.165.160",
-      "port": 16233,
+      "raw": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#%5Bpesok%5D%20%F0%9F%87%BF%F0%9F%87%A6%20%D0%AE%D0%90%D0%A0%20%2301",
+      "address": "102.37.156.224",
+      "port": 443,
       "remark": "[pesok] 🇿🇦 ЮАР #01",
       "country": "ZA",
-      "fingerprint": "55aeb90cb66067842c9b12e77fa7c4b9",
-      "added_date": "2026-12-13",
-      "ping": 283
+      "fingerprint": "55be590f5d2f848167304add2c7bff8e",
+      "added_date": "2026-12-14",
+      "ping": 306
     },
     {
       "protocol": "vmess",
@@ -1345,7 +1345,7 @@
       "remark": "[pesok] 🇿🇦 ЮАР #02",
       "country": "ZA",
       "fingerprint": "ce50b5df18249b4d7f10db7efcf66671",
-      "added_date": "2026-12-13",
+      "added_date": "2026-12-14",
       "ping": -1
     }
   ]
