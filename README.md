@@ -113,10 +113,10 @@ https://sever-xd.github.io/pesok_auto_sub/subscription.txt
 
 | Протокол | Количество |
 | :--- | :--- |
-| `VMESS` | **42** узлов |
-| `SS` | **36** узлов |
-| `TROJAN` | **27** узлов |
-| `VLESS` | **7** узлов |
+| `SS` | **42** узлов |
+| `VMESS` | **40** узлов |
+| `TROJAN` | **24** узлов |
+| `VLESS` | **6** узлов |
 
 </details>
 
