@@ -6,7 +6,7 @@
 
 [![Update VPN Subscription](https://github.com/sever-xd/pesok_auto_sub/actions/workflows/update.yml/badge.svg)](https://github.com/sever-xd/pesok_auto_sub/actions/workflows/update.yml)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online%20Dashboard-10b981?style=flat&logo=github)](https://sever-xd.github.io/pesok_auto_sub/)
-[![Total Servers](https://img.shields.io/badge/Servers-106%20Online-3b82f6?style=flat&logo=server)](https://sever-xd.github.io/pesok_auto_sub/)
+[![Total Servers](https://img.shields.io/badge/Servers-104%20Online-3b82f6?style=flat&logo=server)](https://sever-xd.github.io/pesok_auto_sub/)
 [![Countries](https://img.shields.io/badge/Countries-49%20Locations-f59e0b?style=flat&logo=googleearth)](https://sever-xd.github.io/pesok_auto_sub/)
 [![Protocols](https://img.shields.io/badge/Protocols-VMess%20%7C%20VLESS%20%7C%20SS%20%7C%20Trojan-8b5cf6?style=flat)](https://sever-xd.github.io/pesok_auto_sub/)
 [![Author](https://img.shields.io/badge/Author-sever--xd-ef4444?style=flat&logo=telegram)](https://github.com/sever-xd)
@@ -45,9 +45,9 @@ https://sever-xd.github.io/pesok_auto_sub/subscription.txt
 
 | Метрика | Значение |
 | :--- | :--- |
-| 📅 **Дата обновления** | **`2026-12-28`** |
-| 📦 **Всего серверов в подписке** | **`106`** |
-| ➕ **Добавлено сегодня** | **`99`** |
+| 📅 **Дата обновления** | **`2026-12-29`** |
+| 📦 **Всего серверов в подписке** | **`104`** |
+| ➕ **Добавлено сегодня** | **`79`** |
 | 🌍 **Доступно стран** | **`49`** |
 | 🔄 **Частота синхронизации** | **Каждые 12 часов (06:00 / 18:00 UTC)** |
 
@@ -66,11 +66,11 @@ https://sever-xd.github.io/pesok_auto_sub/subscription.txt
 | 🇰🇷 Южная Корея | `KR` | **3** | 🟢 Онлайн |
 | 🇭🇰 Гонконг | `HK` | **3** | 🟢 Онлайн |
 | 🇨🇦 Канада | `CA` | **3** | 🟢 Онлайн |
-| 🇦🇺 Австралия | `AU` | **3** | 🟢 Онлайн |
-| 🇫🇮 Финляндия | `FI` | **3** | 🟢 Онлайн |
 | 🇸🇪 Швеция | `SE` | **3** | 🟢 Онлайн |
-| 🇹🇷 Турция | `TR` | **3** | 🟢 Онлайн |
+| 🇦🇺 Австралия | `AU` | **2** | 🟢 Онлайн |
+| 🇫🇮 Финляндия | `FI` | **2** | 🟢 Онлайн |
 | 🇮🇳 Индия | `IN` | **2** | 🟢 Онлайн |
+| 🇹🇷 Турция | `TR` | **1** | 🟢 Онлайн |
 | 🇦🇪 ОАЭ | `AE` | **2** | 🟢 Онлайн |
 | 🇦🇹 Австрия | `AT` | **2** | 🟢 Онлайн |
 | 🇧🇪 Бельгия | `BE` | **2** | 🟢 Онлайн |
@@ -86,13 +86,15 @@ https://sever-xd.github.io/pesok_auto_sub/subscription.txt
 | 🇮🇩 Индонезия | `ID` | **2** | 🟢 Онлайн |
 | 🌐 IE | `IE` | **2** | 🟢 Онлайн |
 | 🇮🇱 Израиль | `IL` | **2** | 🟢 Онлайн |
+| 🇮🇹 Италия | `IT` | **2** | 🟢 Онлайн |
 | 🇰🇿 Казахстан | `KZ` | **2** | 🟢 Онлайн |
-| 🇱🇹 Литва | `LT` | **2** | 🟢 Онлайн |
+| 🇱🇻 Латвия | `LV` | **2** | 🟢 Онлайн |
 | 🇲🇽 Мексика | `MX` | **2** | 🟢 Онлайн |
 | 🇲🇾 Малайзия | `MY` | **2** | 🟢 Онлайн |
 | 🇳🇴 Норвегия | `NO` | **2** | 🟢 Онлайн |
 | 🇵🇭 Филиппины | `PH` | **2** | 🟢 Онлайн |
 | 🇵🇱 Польша | `PL` | **2** | 🟢 Онлайн |
+| 🇵🇹 Португалия | `PT` | **2** | 🟢 Онлайн |
 | 🇷🇺 Россия | `RU` | **2** | 🟢 Онлайн |
 | 🇹🇭 Таиланд | `TH` | **2** | 🟢 Онлайн |
 | 🇹🇼 Тайвань | `TW` | **2** | 🟢 Онлайн |
@@ -100,9 +102,7 @@ https://sever-xd.github.io/pesok_auto_sub/subscription.txt
 | 🇺🇿 Узбекистан | `UZ` | **2** | 🟢 Онлайн |
 | 🇻🇳 Вьетнам | `VN` | **2** | 🟢 Онлайн |
 | 🇦🇷 Аргентина | `AR` | **1** | 🟢 Онлайн |
-| 🇮🇹 Италия | `IT` | **1** | 🟢 Онлайн |
-| 🇱🇻 Латвия | `LV` | **1** | 🟢 Онлайн |
-| 🇵🇹 Португалия | `PT` | **1** | 🟢 Онлайн |
+| 🇱🇹 Литва | `LT` | **1** | 🟢 Онлайн |
 | 🇷🇴 Румыния | `RO` | **1** | 🟢 Онлайн |
 | 🇿🇦 ЮАР | `ZA` | **1** | 🟢 Онлайн |
 
@@ -113,10 +113,10 @@ https://sever-xd.github.io/pesok_auto_sub/subscription.txt
 
 | Протокол | Количество |
 | :--- | :--- |
-| `SS` | **40** узлов |
-| `VMESS` | **27** узлов |
-| `VLESS` | **26** узлов |
-| `TROJAN` | **13** узлов |
+| `VLESS` | **44** узлов |
+| `SS` | **37** узлов |
+| `VMESS` | **16** узлов |
+| `TROJAN` | **7** узлов |
 
 </details>
 
